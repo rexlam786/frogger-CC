@@ -61,12 +61,12 @@ collision_layer = 0
 collision_mask = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Borders/FinishArea2D" unique_id=858827358]
-polygon = PackedVector2Array(-183, -309, -185, -140, 180, -143, 179, -312)
+polygon = PackedVector2Array(-183, -309, -184, -218, 181, -217, 179, -312)
 
 [node name="Timer" type="Node" parent="." unique_id=563908009]
 
 [node name="CarTimer" type="Timer" parent="Timer" unique_id=251959395]
-wait_time = 0.15
+wait_time = 0.1
 autostart = true
 
 [node name="ScoreTimer" type="Timer" parent="Timer" unique_id=1237640405]
@@ -79,7 +79,7 @@ y_sort_enabled = true
 position = Vector2(103, 283)
 
 [node name="Player" parent="Objects" unique_id=1079461599 instance=ExtResource("2_lnu2h")]
-position = Vector2(28, 44)
+position = Vector2(14, 262)
 
 [node name="CarStartPosition" type="Node2D" parent="." unique_id=2066864632]
 
@@ -123,7 +123,7 @@ offset_bottom = 23.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("5_iywne")
 theme_override_font_sizes/font_size = 40
-text = "0"
+text = "Get to the end as fast as possible!"
 
 [connection signal="body_entered" from="Borders/FinishArea2D" to="." method="_on_finish_area_2d_body_entered"]
 [connection signal="timeout" from="Timer/CarTimer" to="." method="_on_car_timer_timeout"]
